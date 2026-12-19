@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Unlock Free Gemini Ultra with Jeph (@iiamjeph). Paste a post link, follow on X, and open the drop."
+    />
+    <meta name="theme-color" content="#435468" />
+    <title>yess-free-gemini-ultra | Jeph (@iiamjeph)</title>
+    <link rel="icon" href="assets/jeph.jpg" />
+    <link rel="apple-touch-icon" href="assets/jeph.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="atmosphere__sheen"></div>
+      <div class="atmosphere__orb atmosphere__orb--a"></div>
+      <div class="atmosphere__orb atmosphere__orb--b"></div>
+      <svg class="atmosphere__waves" viewBox="0 0 1440 280" preserveAspectRatio="none">
+        <path
+          d="M0 168 C 180 118, 320 214, 520 168 C 740 116, 900 214, 1120 162 C 1260 130, 1360 176, 1440 154 L 1440 280 L 0 280 Z"
+        />
+        <path
+          d="M0 198 C 220 156, 380 236, 600 196 C 820 156, 980 236, 1200 192 C 1320 168, 1390 206, 1440 188 L 1440 280 L 0 280 Z"
+        />
+        <path
+          d="M0 228 C 240 198, 420 258, 660 226 C 900 194, 1080 256, 1440 220 L 1440 280 L 0 280 Z"
+        />
+      </svg>
+    </div>
+
+    <header class="topbar">
+      <div class="lang" id="lang">
+        <button
+          class="lang__toggle glass-pill"
+          id="langToggle"
+          type="button"
+          aria-haspopup="listbox"
+          aria-expanded="false"
+          aria-controls="langMenu"
+        >
+          <span id="langCurrent">English</span>
+          <span class="lang__chevron" aria-hidden="true"></span>
+        </button>
+        <ul class="lang__menu glass" id="langMenu" role="listbox" hidden>
+          <li>
+            <button type="button" role="option" data-lang="en" aria-selected="true">
+              English
+            </button>
+          </li>
+          <li>
+            <button type="button" role="option" data-lang="es">Español</button>
+          </li>
+          <li>
+            <button type="button" role="option" data-lang="fr">Français</button>
+          </li>
+          <li>
+            <button type="button" role="option" data-lang="hi">हिन्दी</button>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="intro">
+        <a
+          class="creator-pill glass-pill"
+          href="https://x.com/iiamjeph"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            class="avatar avatar--sm"
+            src="assets/jeph.jpg"
+            alt="Jeph"
+            width="36"
+            height="36"
+          />
+          <span class="creator-pill__name">Jeph</span>
+          <span class="creator-pill__dot" aria-hidden="true">·</span>
+          <span class="creator-pill__handle">@iiamjeph</span>
+        </a>
+
+        <h1 class="headline" data-i18n="headline">Open the drop.</h1>
+        <p class="subtitle" data-i18n="subtitle">
+          Paste any @iiamjeph post link, follow on X, and your Free Gemini Ultra
+          link opens.
+        </p>
+
+        <ol class="checklist" aria-label="Drop steps">
+          <li class="check-pill glass-pill" data-check="1">
+            <span class="check-pill__index">1</span>
+            <span class="check-pill__copy">
+              <span class="check-pill__label" data-i18n="step1Short">Step 1</span>
+              <span class="check-pill__title" data-i18n="step1Title"
+                >Paste a post link</span
+              >
+            </span>
+            <span class="check-pill__state" data-check-state="1"></span>
+          </li>
+          <li class="check-pill glass-pill" data-check="2">
+            <span class="check-pill__index">2</span>
+            <span class="check-pill__copy">
+              <span class="check-pill__label" data-i18n="step2Short">Step 2</span>
+              <span class="check-pill__title" data-i18n="step2Title"
+                >Follow @iiamjeph</span
+              >
+            </span>
+            <span class="check-pill__state" data-check-state="2"></span>
+          </li>
+          <li class="check-pill glass-pill" data-check="unlock">
+            <span class="check-pill__index">3</span>
+            <span class="check-pill__copy">
+              <span class="check-pill__label" data-i18n="unlockShort">Unlock</span>
+              <span class="check-pill__title" data-i18n="unlockTitle"
+                >Open the link</span
+              >
+            </span>
+            <span class="check-pill__state" data-check-state="unlock"></span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="card glass" aria-labelledby="cardTitle">
+        <div class="card__head">
+          <h2 id="cardTitle" data-i18n="howItWorks">How it works</h2>
+          <p class="card__counter" id="stepCounter">1 / 3</p>
+        </div>
+
+        <div class="progress" id="progress" aria-hidden="true">
+          <span class="progress__seg is-active" data-seg="1"></span>
+          <span class="progress__seg" data-seg="2"></span>
+          <span class="progress__seg" data-seg="3"></span>
+        </div>
+
+        <div class="card__stage">
+          <p class="step-numeral" id="stepNumeral">01</p>
+
+          <article class="step is-active" data-screen="1">
+            <p class="step-badge" data-i18n="step1Badge">Step 1 of 2: Paste a post link</p>
+            <h3 class="step-title" data-i18n="step1Heading">Paste a post link</h3>
+            <p class="step-copy" data-i18n="step1Copy">
+              Paste any @iiamjeph X post URL to start the drop.
+            </p>
+
+            <label class="field-label" for="postUrl" data-i18n="postLinkLabel"
+              >@iiamjeph post link</label
+            >
+            <div class="field-row">
+              <input
+                class="field"
+                id="postUrl"
+                name="postUrl"
+                type="url"
+                inputmode="url"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="https://x.com/iiamjeph/status/…"
+              />
+              <button class="btn btn--ghost" id="pasteBtn" type="button" data-i18n="paste">
+                Paste
+              </button>
+            </div>
+            <p class="note" id="step1Note" role="status" aria-live="polite"></p>
+          </article>
+
+          <article class="step" data-screen="2" hidden>
+            <p class="step-badge" data-i18n="step2Badge">Step 2 of 2: Follow @iiamjeph</p>
+            <div class="follow-block">
+              <img
+                class="avatar avatar--lg"
+                src="assets/jeph.jpg"
+                alt="Jeph"
+                width="88"
+                height="88"
+              />
+              <h3 class="step-title" data-i18n="followJeph">Follow Jeph</h3>
+              <p class="step-copy" data-i18n="step2Copy">
+                Tap the button, follow @iiamjeph on X, then come back to this page.
+              </p>
+              <a
+                class="btn btn--primary"
+                id="followBtn"
+                href="https://x.com/intent/follow?screen_name=iiamjeph"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="followOnX"
+                >Follow on X</a
+              >
+            </div>
+            <p class="note" id="step2Note" role="status" aria-live="polite"></p>
+          </article>
+
+          <article class="step" data-screen="3" hidden>
+            <p class="step-badge" data-i18n="unlockBadge">Unlock: Open your link</p>
+            <h3 class="step-title" data-i18n="unlockHeading">Open your link</h3>
+            <p class="step-copy" id="unlockCopy" data-i18n="unlockLocked">
+              Complete both steps to unlock.
+            </p>
+            <a
+              class="btn btn--primary is-disabled"
+              id="unlockBtn"
+              href="https://one.google.com/ai-student?g1_landing_page=75"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-disabled="true"
+              tabindex="-1"
+              data-i18n="openGemini"
+              >Open Free Gemini Ultra</a
+            >
+          </article>
+        </div>
+
+        <div class="card__nav">
+          <button class="btn btn--ghost" id="backBtn" type="button" data-i18n="back">
+            Back
+          </button>
+          <div class="dots" id="dots" role="tablist" aria-label="Steps">
+            <button class="dot is-active" type="button" data-dot="1" aria-label="Step 1"></button>
+            <button class="dot" type="button" data-dot="2" aria-label="Step 2"></button>
+            <button class="dot" type="button" data-dot="3" aria-label="Unlock"></button>
+          </div>
+          <button class="btn btn--primary" id="nextBtn" type="button" data-i18n="next">
+            Next
+          </button>
+        </div>
+
+        <p class="card__status" id="liveStatus" data-i18n="statusZero">0 of 2 steps done</p>
+      </section>
+    </main>
+
+    <div class="popup-root" id="popupRoot" hidden>
+      <div class="popup-backdrop" id="popupBackdrop"></div>
+      <div
+        class="popup glass"
+        id="followPopup"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="popupTitle"
+      >
+        <button
+          class="popup__close"
+          id="popupClose"
+          type="button"
+          aria-label="Dismiss"
+        >
+          ×
+        </button>
+        <img
+          class="avatar avatar--lg"
+          src="assets/jeph.jpg"
+          alt="Jeph"
+          width="88"
+          height="88"
+        />
+        <h2 id="popupTitle" data-i18n="followJeph">Follow Jeph</h2>
+        <p class="popup__handle">@iiamjeph</p>
+        <p class="popup__line" data-i18n="popupLine">
+          Daily AI drops, free tools &amp; builds.
+        </p>
+        <a
+          class="btn btn--primary"
+          id="popupFollowBtn"
+          href="https://x.com/intent/follow?screen_name=iiamjeph"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="followOnX"
+          >Follow on X</a
+        >
+        <button class="btn btn--text" id="popupLater" type="button" data-i18n="maybeLater">
+          Maybe later
+        </button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
